@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+python-dotenv = "*"
+fastapi = "*"
+uvicorn = {extras = ["standard"], version = "*"}
+fastapi-users = {extras = ["sqlalchemy"], version = "*"}
+pydantic = "*"
+sqlalchemy = "*"
+imagekitio = "*"
+streamlit = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
