@@ -43,3 +43,9 @@ htmlcov/
 # Logs
 *.log
 logs/
+
+.lock
+Pipfile.lock
+Pipfile
+uv.lock
+
